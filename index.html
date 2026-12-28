@@ -695,6 +695,14 @@
               <p class="coming-soon">Coming Soon</p>
               <a class="back-link" href="#front">&larr; Back to the front</a>
             </section>
+            <section class="view topic-page" id="view-inner-views" hidden aria-labelledby="title-inner-views">
+              <h2 id="title-inner-views" tabindex="-1">INNER VIEWS</h2>
+              <p class="topic-sub">Not Typical Interviews</p>
+              <div class="topic-rule" aria-hidden="true"></div>
+              <p class="topic-essence">Not typical interviews.</p>
+              <p class="coming-soon" style="margin-top:26px">Coming Soon</p>
+              <a class="back-link" href="#front">&larr; Back to the front</a>
+            </section>
           </div>
         </div>
         <div class="scrollbar" aria-label="Scroll the page content">
@@ -715,7 +723,8 @@
           ['library', 'Library'],
           ['store', 'Store'],
           ['radio', 'Radio'],
-          ['events', 'Events']
+          ['events', 'Events'],
+          ['inner-views', 'Inner Views']
         ];
         var titles = { front: 'Christ-in-Hip-Hop' };
         topics.forEach(function (t) { titles[t[0]] = t[1] + ' — Christ-in-Hip-Hop'; });
